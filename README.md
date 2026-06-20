@@ -36,10 +36,6 @@ Preview the production build:
 npm run preview
 ```
 
-## Publish
-
-The app is a static React site. Build the app and deploy the `dist/` folder to any static host.
-
 ## Notes
 
 - All client data is stored locally in the browser and is not shared with any external service.
